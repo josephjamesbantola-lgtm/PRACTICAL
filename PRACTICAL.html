@@ -1,0 +1,166 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Showcase by Joseph James J. Bantola</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 20px auto;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .example {
+      padding: 15px;
+      margin: 10px 0;
+      border: 1px dashed #ccc;
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    h2 {
+      margin-top: 0;
+      color: #4CAF50;
+    }
+    
+    .box {
+      width: 100px;
+      height: 100px;
+      background: lightblue;
+      transition: transform 0.3s;
+    }
+    .box:hover {
+      transform: rotate(50deg) scale(1.1);
+    }
+    .gradient {
+      height: 100px;
+      background: linear-gradient(90deg, #ff7e9f, #feb90b);
+    }
+    .circle {
+      width: 100px;
+      height: 100px;
+      background: #4CAF50;
+      border-radius: 50%;
+    }
+    .shadow {
+      padding: 20px;
+      background: white;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    }
+    .hover-button {
+      padding: 10px 20px;
+      background: #2196F3;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .hover-button:hover {
+      background: #0b79d0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CSS Showcase Website</h1>
+    <p>Explore 5 CSS techniques with examples and code</p>
+  </header>
+
+  <div class="container">
+    <!-- Example 1 -->
+    <div class="card">
+      <h2>1. CSS Transforms & Hover (put your cursor over the box :0)</h2>
+      <div class="example">
+        <div class="box"></div>
+      </div>
+      <pre><code>.box {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+  transition: transform 0.3s;
+}
+.box:hover {
+  transform: rotate(15deg) scale(1.1);
+}</code></pre>
+    </div>
+
+    <!-- Example 2 -->
+    <div class="card">
+      <h2>2. CSS Gradients</h2>
+      <div class="example gradient"></div>
+      <pre><code>.gradient {
+  height: 100px;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+}</code></pre>
+    </div>
+
+    <!-- Example 3 -->
+    <div class="card">
+      <h2>3. Circle with Border Radius</h2>
+      <div class="example">
+        <div class="circle"></div>
+      </div>
+      <pre><code>.circle {
+  width: 100px;
+  height: 100px;
+  background: #4CAF10;
+  border-radius: 80%;
+}</code></pre>
+    </div>
+
+    <!-- Example 4 -->
+    <div class="card">
+      <h2>4. Box Shadow</h2>
+      <div class="example shadow">This box has a shadow</div>
+      <pre><code>.shadow {
+  padding: 20px;
+  background: white;
+  box-shadow: 30px 30px 30px rgba(3,3,3,3.3);
+}</code></pre>
+    </div>
+
+    <!-- Example 5 -->
+    <div class="card">
+      <h2>5. Button Hover Effect (It doesn't do anything :p)</h2>
+      <div class="example">
+        <button class="hover-button">Hover Me</button>
+      </div>
+      <pre><code>.hover-button {
+  padding: 10px 20px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.hover-button:hover {
+  background: #0b79d0;
+}</code></pre>
+    </div>
+  </div>
+</body>
+</html>
